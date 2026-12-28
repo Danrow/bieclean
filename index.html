@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/BieClean-ico.png" type="image/png" />
+    <title>BieClean</title>
+</head>
+<body>
+    <header>
+        <div id="header-x">
+            <a href="#"><img class="logo" src="img/BieClean-logo.png"></a>
+
+            <nav>
+                <ul id="nav-header">
+                    <li><a href="#">Inicial</a></li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+
+
+    </main>
+    <footer>
+        <p>© 2026 Bie Clean — Todos os direitos reservados.</p>
+        <div id="footer-x">
+            
+            Contatos:
+            <a aria-label="WhatsApp" href="https://wa.me/" target="_blank">whatsapp <i class="fa-brands fa-whatsapp"></i></a>
+            <a aria-label="facebook" href="https://www.facebook.com/profile.php?id=61598043636878" target="_blank">facebook <i class="fa-brands fa-facebook"></i></a>
+            <a aria-label="instagram" href="" target="_blank">instagram <i class="fa-brands fa-instagram"></i></a>
+            <a aria-label="E-mail" href="mailto:" target="_blank"> e-mail <i class="far fa-envelope"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        const msg = encodeURIComponent("Olá, quero um orçamento de higienização");
+        const link = `https://wa.me/5511987654321?text=${msg}`;
+        document.getElementById('btn-whats').href = link;
+    </script>
+</body>
+</html>
