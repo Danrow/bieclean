@@ -30,22 +30,30 @@
         <div id="header-x">
             <a href="#"><img class="logo" src="img/BieClean-logo.png"></a>
 
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
             <nav>
                 <ul id="nav-header">
-                    <li><a href="#">Inicial</a></li>
-                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#topo">Inicial</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
                     <li><a href="#footer-x">Contato</a></li>
                 </ul>
             </nav>
         </div>
     </header>
-    <main>
+    <main id="topo">
         <section>
             <div class="div-x hero">
                 <div class="div-y div-texto">
                     <h1>Seu lar limpo, protegido e pronto para você</h1>
                     <p>Cuidamos da limpeza e higienização do seu ambiente com produtos de qualidade e atenção aos detalhes. Atendimento na Zona Sul, Zona Oeste e Zona Norte do Rio de Janeiro.</p>
-                    <div class="div-x">
+                    <div class="div-x btn-hero">
                         <a id="btn-whats2" class="btn whats" href="" target="_blank"><i class="fa-brands fa-whatsapp"></i>SOLICITAR ORÇAMENTO</a>
                         <a class="btn" href="" target="_blank">Locais de Atendimento</a>
                     </div>
@@ -60,9 +68,61 @@
                 </div>
             </div>
         </section>
-        <section>
-            <div class="div-x">
 
+        <!-- Sobre -->
+
+        <section class="sobre" id="sobre">
+            <div class="sobre-container">
+                <h2>Sobre a Bie Clean</h2>
+                <p>
+                A Bie Clean nasceu com o propósito de levar mais limpeza, cuidado e
+                proteção para dentro da sua casa.
+                </p>
+                <p>
+                Somos especializados em higienização de estofados, oferecendo soluções
+                para renovar sofás, colchões, poltronas, cadeiras e outros tecidos.
+                </p>
+                <p>
+                Acreditamos que um ambiente limpo e bem cuidado faz toda a diferença no
+                conforto e no bem-estar da família.
+                </p>
+                <p>
+                Nosso compromisso é cuidar dos seus estofados com atenção, dedicação e
+                qualidade, proporcionando mais higiene, conforto e tranquilidade para você.
+                </p>
+                <p class="sobre-tag">
+                <i class="fa-solid fa-couch"></i> Bie Clean – Seu estofado renovado, seu ambiente mais cuidado!
+                </p>
+            </div>
+        </section>
+
+        <!-- Dica -->
+
+        <section class="dica">
+            <div class="dica-container">
+                <h2>Você sabia?</h2>
+                <p>
+                Seu sofá pode esconder muito mais sujeira do que seus olhos conseguem
+                enxergar.
+                </p>
+                <p>
+                Com o uso diário, os estofados acumulam poeira, ácaros, suor e resíduos
+                que comprometem a higiene do ambiente.
+                </p>
+                <p>
+                Por isso, a higienização regular é tão importante!
+                </p>
+                <p>
+                A Bie Clean cuida dos seus estofados para devolver aquela sensação de
+                limpeza, frescor e aconchego à sua casa.
+                </p>
+                <p class="dica-cta">
+                Não espere a sujeira aparecer!
+                <br>
+                <a id="btn-whats3" class="btn whats" href="" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> Agende agora ∙ (21) 99056-7585
+                </a>
+                </p>
             </div>
         </section>
 
@@ -112,27 +172,63 @@
             <div class="benefit"><span class="check">✓</span> Agende já seu horário!</div>
             </div>
         </section>
+
+        <section class="galeria" id="galeria">
+        <h2>Nossos trabalhos</h2>
+
+        <!-- Slider antes/depois -->
+        <div class="antes-depois">
+            <img src="img/sofa-depois.jpg" alt="Sofá depois da higienização" class="ad-img">
+            <img src="img/sofa-antes.jpg" alt="Sofá antes da higienização" class="ad-img ad-antes">
+            <input type="range" class="ad-range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+            <div class="ad-linha"></div>
+        </div>
+
+        <!-- Outras fotos -->
+        <div class="galeria-grid">
+            <figure class="galeria-item">
+            <img src="img/limpando-sofa.jpeg" alt="Higienização de sofá com vapor">
+            <figcaption>Higienização com vapor</figcaption>
+            </figure>
+            <figure class="galeria-item">
+            <img src="img/sala-limpa.jpeg" alt="Sala com sofá limpo">
+            <figcaption>Ambiente limpo e Higienizado</figcaption>
+            </figure>
+        </div>
+        </section>
     </main>
 
     <footer>
-        <p>© 2026 Bie Clean — Todos os direitos reservados.</p>
+        
         <div id="footer-x">
             
             Contatos:
-            <a aria-label="WhatsApp" href="https://wa.me/5521990567585" target="_blank">whatsapp <i class="fa-brands fa-whatsapp"></i></a>
-            <a aria-label="facebook" href="https://www.facebook.com/profile.php?id=61598043636878" target="_blank">facebook <i class="fa-brands fa-facebook"></i></a>
-            <a aria-label="instagram" href="https://www.instagram.com/clean.bie?fqnt=azFiMXc3MXI1NWRi" target="_blank">instagram <i class="fa-brands fa-instagram"></i></a>
-            <a aria-label="E-mail" href="mailto:" target="_blank"> e-mail <i class="far fa-envelope"></i></a>
+            <a aria-label="WhatsApp" href="https://wa.me/5521990567585" target="_blank"> <span class="social-text">whatsapp</span> <i class="fa-brands fa-whatsapp"></i></a>
+            <a aria-label="facebook" href="https://www.facebook.com/profile.php?id=61598043636878" target="_blank"> <span class="social-text">facebook</span> <i class="fa-brands fa-facebook"></i></a>
+            <a aria-label="instagram" href="https://www.instagram.com/clean.bie?fqnt=azFiMXc3MXI1NWRi" target="_blank"> <span class="social-text">instagram</span> <i class="fa-brands fa-instagram"></i></a>
+            <a aria-label="E-mail" href="mailto:" target="_blank"> <span class="social-text">e-mail</span> <i class="far fa-envelope"></i></a>
         </div>
+        <p>© 2026 Bie Clean — Todos os direitos reservados.</p>
     </footer>
 
     <script>
-        const msg = encodeURIComponent("Olá, quero um orçamento de higienização");
-        const msg2 = encodeURIComponent("Olá, quero um orçamento de higienização");
-        const link = `https://wa.me/5521990567585?text=${msg}`;
-        const link2 = `https://wa.me/5521990567585?text=${msg}`;
+        const link = `https://wa.me/5521990567585?text=${encodeURIComponent("Olá, quero agendar uma higienização")}`;
+        const link2 = `https://wa.me/5521990567585?text=${encodeURIComponent("Olá, quero agendar uma higienização")}`;
+        const link3 = `https://wa.me/5521990567585?text=${encodeURIComponent("Olá, quero agendar uma higienização")}`;
         document.getElementById('btn-whats').href = link;
         document.getElementById('btn-whats2').href = link2;
+        document.getElementById('btn-whats3').href = link3;
+
+
+        const range = document.querySelector('.ad-range');
+        const antes = document.querySelector('.ad-antes');
+        const linha = document.querySelector('.ad-linha');
+
+        range.addEventListener('input', () => {
+        const val = range.value;
+        antes.style.clipPath = `inset(0 ${100 - val}% 0 0)`;
+        linha.style.left = val + '%';
+        });   
     </script>
 </body>
 </html>
